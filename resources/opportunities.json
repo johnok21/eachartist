@@ -5,12 +5,12 @@
   "who": "Any artist living full-time in California",
   "what": "Up to $600 for workshops, conference or festival registration, a coach or consultant, memberships, travel, and the childcare you need to attend. Applications open on the 16th of each month and close on the 15th at 11:59 a.m. PT; you hear back by the 16th of the following month.",
   "cost": "Free to apply",
-  "deadline": "2026-11-15",
+  "deadline": "2026-12-15",
   "recurring": "15th of every month",
   "location": "California",
   "url": "https://cciarts.org/quick-grant/",
   "link_label": "CCI Quick Grant",
-  "verified_on": "2026-10-27",
+  "verified_on": "2026-11-29",
   "status": "live"
  },
  {
@@ -42,17 +42,17 @@
   "status": "live"
  },
  {
-  "section": "show",
-  "title": "Theatre Bay Area General Auditions 2027",
+  "section": "watch",
+  "title": "Theatre Bay Area General Auditions",
   "who": "Actors, union and non-union, with a free TBA individual membership",
-  "what": "Live auditions Feb 6 and 7, 2027 at A.C.T.'s Strand Theater in San Francisco, in front of Bay Area theatre companies. Slots are limited; apply by Nov 19.",
+  "what": "Live auditions in front of Bay Area theatre companies. Applications for the Feb 2027 auditions closed Nov 19, 2026; watch the page for the next call.",
   "cost": "Free to apply and audition",
-  "deadline": "2026-11-19",
-  "recurring": "",
+  "deadline": "",
+  "recurring": "Watch for the next call",
   "location": "San Francisco",
   "url": "https://www.theatrebayarea.org/general-auditions/",
   "link_label": "General Auditions",
-  "verified_on": "2026-10-27",
+  "verified_on": "2026-11-29",
   "status": "live"
  },
  {
@@ -374,7 +374,7 @@
   "location": "San Francisco",
   "url": "https://www.sf.gov/grants",
   "link_label": "sf.gov/grants",
-  "verified_on": "2026-10-27",
+  "verified_on": "2026-11-29",
   "status": "live"
  },
  {
@@ -458,8 +458,8 @@
   "location": "San Francisco",
   "url": "https://artistspacetrust.org/celadon-house-application",
   "link_label": "Celadon House",
-  "verified_on": "2026-11-09",
-  "status": "live"
+  "verified_on": "2026-11-29",
+  "status": "cut"
  },
  {
   "section": "learn",
@@ -535,14 +535,14 @@
   "section": "help",
   "title": "Rauschenberg Medical Emergency Grants (NYFA)",
   "who": "Visual artists, film/video and digital artists, and choreographers, 21+, living in the US, with income under about $80,000",
-  "what": "One-time grants up to $5,000 for a recent, unexpected medical, dental, or mental health emergency. Cycles open every two months; Cycle 39 closes Nov 17, 2026 at 5 p.m. ET, and the next cycle should open in December.",
+  "what": "One-time grants up to $5,000 for a recent, unexpected medical, dental, or mental health emergency. Cycles open about every two months. Cycle 39 closed Nov 17, 2026, and NYFA hasn't posted the next cycle's dates yet, so check the page.",
   "cost": "Free to apply",
-  "deadline": "2026-11-17",
+  "deadline": "",
   "recurring": "Cycles every two months",
   "location": "Online",
   "url": "https://www.nyfa.org/awards-grants/rauschenberg-medical-emergency-grants/",
   "link_label": "Medical Emergency Grants",
-  "verified_on": "2026-11-09",
+  "verified_on": "2026-11-29",
   "status": "live"
  },
  {
